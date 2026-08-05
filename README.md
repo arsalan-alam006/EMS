@@ -1,6 +1,6 @@
-# 🚀 Employee Management System with Attrition Prediction
+# 🚀 Employee Management System 
 
-AI-powered Employee Management System with predictive analytics for employee attrition.
+AI-powered Employee Management System 
 
 ## 🌟 Features
 
@@ -9,7 +9,6 @@ AI-powered Employee Management System with predictive analytics for employee att
 - **Attendance Tracking** - Mark and monitor daily attendance
 - **Leave Management** - Apply, approve, and track leaves
 - **Salary Processing** - Manage employee salaries
-- **🎯 Attrition Prediction** - AI-powered prediction of employee turnover risk
 - **Real-time Notifications** - Stay updated on system activities
 - **Analytics Dashboard** - Visual insights and reports
 
